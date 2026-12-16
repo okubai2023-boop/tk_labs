@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Контактна інформація</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="photo/favicon.png" type="image/x-icon">
+</head>
+
+<body>
+    <header>
+        <h1>Контактна інформація</h1>
+    </header>
+
+    <nav>
+        <ul>
+            <li> <a href="index.html"> Головна сторінка </a> </li>
+            <li> <a href="lviv.html"> Блог про Львів </a> </li>
+            <li> <a href="odesa.html"> Блог про Одесу </a> </li>
+            <li> <a href="kyiv.html"> Блог про Київ </a> </li>
+            <li> <a href="gallery.html"> Галерея </a> </li>
+            <li> <a href="contact.html"> Контакти </a> </li>
+            <li> <a href="subscribe.html"> Підписка </a> </li>
+        </ul>
+    </nav>
+
+    <main>
+        <section  id="photo-gallery">
+            <h2>Написати нам повідомлення</h2>
+            <form action="#" method="post" class="custom-form">
+
+                <div>
+                    <label for="username">Ваше ім'я:</label>
+                    <input type="text" id="username" name="username" placeholder="Іван Іваненко" required>
+                </div>
+
+                <div>
+                    <label for="useremail">Електронна пошта:</label>
+                    <input type="email" id="useremail" name="useremail" placeholder="example@mail.com" required>
+                </div>
+
+                <div>
+                    <label for="subject">Тема повідомлення:</label>
+                    <input type="text" id="subject" name="subject" placeholder="Співпраця / Порада" required>
+                </div>
+
+                <div>
+                    <label for="message">Ваше повідомлення:</label>
+                    <textarea id="message" name="message" rows="5" placeholder="Напишіть ваш текст тут..."
+                        required></textarea>
+                </div>
+
+                <button type="submit" class="btn-submit">Надіслати повідомлення</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <li> <a href="#"> Про нас </a> </li>
+        <li> <a href="#"> Політика конфіденційності </a> </li>
+        <li> <a href="#"> Умови використання </a> </li>
+        &copy;Copyright 2026 by Oleksandr K. All right reserved.
+    </footer>
+
+</body>
+
+</html>
